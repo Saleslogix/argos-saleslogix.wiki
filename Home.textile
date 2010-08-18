@@ -1,1 +1,3 @@
 Welcome to the argos-saleslogix wiki!
+
+For details on creating an application using the argos-sdk framework, please take a look at the argos-sdk wiki.
