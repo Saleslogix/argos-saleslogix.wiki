@@ -33,4 +33,4 @@ As of 1/25/2013 this branch has not been merged back into the parent (2.0) branc
     * Locking the opportunity rate disables the exchange rate and exchange code fields
     * Exchange rate date is readonly, and is on the edit page for reference only
 * Opportunity product detail page will show the extended price in base/opportunity/user rates when multicurrency is on
-
+* Added a new field type: "multiCurrency". This field extends decimal and creates a new "setCurrencyCode" method that will update the innerHTML of a span to display the currency code. Also contains a "currencyCode" property that you can set as part of the layout if you desire to set a static code.
