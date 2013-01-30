@@ -7,7 +7,7 @@ The mobile client does not support a "my activities" view that is available in t
 This branch has not been merged back into the parent (2.0) branch
 
 # Details
-[topic-my-activities](https://github.com/SageSalesLogix/argos-saleslogix/tree/topic-my-activities) was created for viewing "my activites" support in argos-saleslogix. This branch is based of the 2.0 branch.
+[topic-my-activities](https://github.com/SageSalesLogix/argos-saleslogix/tree/topic-my-activities) was created for viewing "my activites" support in argos-saleslogix. This branch is based of the 2.0 branch. [diff stats](https://github.com/SageSalesLogix/argos-saleslogix/compare/2.0...topic-my-activities)
 
 # Changes
 * New list view: Views/Activity/MyList.js with the id: "myactivity_list"
