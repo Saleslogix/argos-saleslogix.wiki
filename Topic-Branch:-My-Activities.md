@@ -13,5 +13,6 @@ This branch has not been merged back into the parent (2.0) branch
 * New list view: Views/Activity/MyList.js with the id: "myactivity_list"
     * Pulls data from the userActivities endpoint
     * Inherits from Activity/List
-    * Default where clause will filter out declined statuses or literature types.
+    * Default where clause will filter out declined statuses or literature types
+    * Added quick actions to complete and accept or decline the activity
 * Added new my activity list view to the list of default views shown on the home page (Application.getDefaultViews)
