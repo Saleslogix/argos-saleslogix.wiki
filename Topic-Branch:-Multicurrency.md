@@ -4,7 +4,7 @@ The mobile client does not support multicurrency. Viewing opportunities or oppor
 2.0
 
 ### Merge Status
-As of 1/25/2013 this branch has not been merged back into the parent (2.0) branch
+This branch has been merged into the 2.1 branch.
 
 # Details
 [topic-multicurrency](https://github.com/SageSalesLogix/argos-saleslogix/tree/topic-multicurrency) was created for multicurrency support in argos-saleslogix. This branch is based of the 2.0 branch.
