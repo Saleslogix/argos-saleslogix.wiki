@@ -4,7 +4,7 @@ The mobile client does not support a "my activities" view that is available in t
 2.0
 
 ### Merge Status
-This branch has not been merged back into the parent (2.0) branch
+This branch has been merged into the 2.1 branch.
 
 # Details
 [topic-my-activities](https://github.com/SageSalesLogix/argos-saleslogix/tree/topic-my-activities) was created for viewing "my activites" support in argos-saleslogix. This branch is based of the 2.0 branch. [diff stats](https://github.com/SageSalesLogix/argos-saleslogix/compare/2.0...topic-my-activities)
