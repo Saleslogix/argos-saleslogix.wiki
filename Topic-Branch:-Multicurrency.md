@@ -8,7 +8,7 @@ This branch has been merged into the 2.1 branch.
 
 # Details
 [topic-multicurrency](https://github.com/SageSalesLogix/argos-saleslogix/tree/topic-multicurrency) was created for multicurrency support in argos-saleslogix. This branch is based of the 2.0 branch.
-[topic-opportunity-products](https://github.com/SageSalesLogix/argos-saleslogix/tree/topic-opportunity-products) was merged into this branch before work began. For more information on opportunity products, [click here](https://github.com/SageSalesLogix/argos-saleslogix/wiki/Topic-Branch:-Opportunity-Products)
+topic-opportunity-products was merged into this branch before work began. For more information on opportunity products, [click here](https://github.com/SageSalesLogix/argos-saleslogix/wiki/Topic-Branch:-Opportunity-Products)
 
 # Changes
 * New configuration option: multiCurrency (boolean)
