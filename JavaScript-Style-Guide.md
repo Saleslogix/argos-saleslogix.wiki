@@ -156,14 +156,7 @@ callSomething2 ( arg1 , arg2 );
 ```
 
 ## 6. Equality
-* Always use === in favor of == with one exception: checking for `null` and `undefined` by comparing against `null`
-
-**Example**
-```javascript
-    // Checks something for null or undefined
-    if (something == null) {
-    }
-```
+* Always use === in favor of ==
 
 ## 7. Quotes
 * Always use a single quote, so templates can use double quotes for HTML attributes
