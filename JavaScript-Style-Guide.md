@@ -1,5 +1,5 @@
-## 1. Use JSHint
-See installing GruntJS on the main readme. There is a grunt task for jshint, simply run: `grunt jshint` from the command line.
+## 1. Use JSHint (linting) and JSCS (style enforcement)
+See installing GruntJS on the main REAMDE. There is a grunt task for jshint and jscs, simply run: `grunt check` from the command line and both will execute.
 
 ## 2. Spacing
 * Indent using 4 spaces
