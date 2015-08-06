@@ -1,3 +1,8 @@
+# This Style Guide Is Obsolete #
+Versions 3.4 and later will be using ES6 and the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
+
+
+## ES5 Style Guide (3.3 and lower) ##
 ## 1. Use JSHint (linting) and JSCS (style enforcement)
 See installing GruntJS on the main REAMDE. There is a grunt task for jshint and jscs, simply run: `grunt check` from the command line and both will execute.
 
